@@ -1,0 +1,9 @@
+# AIResQ is used only as an independent test set.
+# Update path to the directory containing images/ and labels/.
+path: /absolute/path/to/AIResQ-person
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Person

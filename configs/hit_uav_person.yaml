@@ -1,0 +1,8 @@
+# Update path to the directory containing images/ and labels/.
+path: /absolute/path/to/HIT-UAV-person
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: Person

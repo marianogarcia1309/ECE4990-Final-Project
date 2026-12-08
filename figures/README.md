@@ -1,0 +1,1 @@
+The figures in this directory are generated from the archived experiment outputs with `src/plot_results.py`. They are included for the README, paper, and presentation; raw datasets and model weights are intentionally excluded.

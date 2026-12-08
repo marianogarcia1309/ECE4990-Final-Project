@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebooks and local environments
+.ipynb_checkpoints/
+.env
+
+# Datasets and model weights
+data/
+datasets/
+*.pt
+*.onnx
+*.engine
+
+# Training outputs
+runs/
+results/person_experiment/*
+*.cache
+
+# Colab / local paths
+drive/
+content/
